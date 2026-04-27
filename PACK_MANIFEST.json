@@ -1,0 +1,20 @@
+{
+  "pack": {
+    "key": "pf2e-src-ec",
+    "title": "PF2e Source Bundle: EC",
+    "description": "PF2e source-series bundle for Extinction Curse Player's Guide, Extinction Curse #1: The Show Must Go On, Extinction Curse #2: Legacy of the Lost God, Extinction Curse #3: Life's Long Shadows, Extinction Curse #4: Siege of the Dinosaurs, Extinction Curse #5: Lord of the Black Sands, Extinction Curse #6: The Apocalypse Prophet.",
+    "sources": [
+      "ec0",
+      "ec1",
+      "ec2",
+      "ec3",
+      "ec4",
+      "ec5",
+      "ec6"
+    ]
+  },
+  "counts": {
+    "resource_instances": 294,
+    "source_instances": 7
+  }
+}

@@ -1,0 +1,1810 @@
+{
+  "resources": [
+    {
+      "id": "feat_golem_grafter_dedication__ec3_",
+      "name": "Golem Grafter Dedication",
+      "path": "resources/feat_golem_grafter_dedication_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "animal_trainer__ec2_",
+      "name": "Animal Trainer",
+      "path": "resources/archetype_animal_trainer_ec2.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "oil_living_graffiti__ec1_",
+      "name": "Oil Living Graffiti",
+      "path": "resources/monster_oil_living_graffiti_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "yaashka__ec2_",
+      "name": "Yaashka",
+      "path": "resources/monster_yaashka_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "feat_quicken_heartbeat__ec3_",
+      "name": "Quicken Heartbeat",
+      "path": "resources/feat_quicken_heartbeat_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_lobbed_attack__ec1_",
+      "name": "Lobbed Attack",
+      "path": "resources/feat_lobbed_attack_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sodbuster__ec3_",
+      "name": "Sodbuster",
+      "path": "resources/feat_sodbuster_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "whip_of_compliance__ec2_",
+      "name": "Whip of Compliance",
+      "path": "resources/item_whip_of_compliance_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.851319+00:00"
+    },
+    {
+      "id": "feat_unrivaled_builder__ec3_",
+      "name": "Unrivaled Builder",
+      "path": "resources/feat_unrivaled_builder_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mimic_protections__ec6_",
+      "name": "Mimic Protections",
+      "path": "resources/feat_mimic_protections_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shoony_lore__ec3_",
+      "name": "Shoony Lore",
+      "path": "resources/feat_shoony_lore_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ec2",
+      "name": "source_ec2",
+      "path": "resources/source_source_ec2.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "ec3",
+      "name": "source_ec3",
+      "path": "resources/source_source_ec3.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "xulgath_hardscale__ec4_",
+      "name": "Xulgath Hardscale",
+      "path": "resources/monster_xulgath_hardscale_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "noxious_jerkin__ec4_",
+      "name": "Noxious Jerkin",
+      "path": "resources/item_noxious_jerkin_ec4.rpg",
+      "updated_at": "2026-04-20T18:19:33.854937+00:00"
+    },
+    {
+      "id": "corrupted_priest__ec1_",
+      "name": "Corrupted Priest",
+      "path": "resources/monster_corrupted_priest_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "barking_stag__ec6_",
+      "name": "Barking Stag",
+      "path": "resources/monster_barking_stag_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "xulgath_herd_tender__ec4_",
+      "name": "Xulgath Herd-tender",
+      "path": "resources/monster_xulgath_herd_tender_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "shoony_shovel__ec3_",
+      "name": "Shoony Shovel",
+      "path": "resources/item_shoony_shovel_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:33.852883+00:00"
+    },
+    {
+      "id": "convergent_kendley_nathrael__ec6_",
+      "name": "Convergent Kendley Nathrael",
+      "path": "resources/monster_convergent_kendley_nathrael_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "skarja__ec3_",
+      "name": "Skarja",
+      "path": "resources/monster_skarja_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "war_sauropelta__ec4_",
+      "name": "War Sauropelta",
+      "path": "resources/monster_war_sauropelta_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "ginjana_mindkeeper__ec3_",
+      "name": "Ginjana Mindkeeper",
+      "path": "resources/monster_ginjana_mindkeeper_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "flea_swarm__ec1_",
+      "name": "Flea Swarm",
+      "path": "resources/monster_flea_swarm_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "turpin_rowe_lumberjack__ec3_",
+      "name": "Turpin Rowe Lumberjack",
+      "path": "resources/archetype_turpin_rowe_lumberjack_ec3.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "hollow_hush__ec5_",
+      "name": "Hollow Hush",
+      "path": "resources/monster_hollow_hush_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "staff_of_the_black_desert_greater__ec5_",
+      "name": "Staff Of The Black Desert (greater)",
+      "path": "resources/item_staff_of_the_black_desert_greater_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.860293+00:00"
+    },
+    {
+      "id": "delamar_gianvin__ec2_",
+      "name": "Delamar Gianvin",
+      "path": "resources/monster_delamar_gianvin_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "staff_of_sieges__ec6_",
+      "name": "Staff of Sieges",
+      "path": "resources/item_staff_of_sieges_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.865229+00:00"
+    },
+    {
+      "id": "anchor_spear__ec5_",
+      "name": "Anchor Spear",
+      "path": "resources/item_anchor_spear_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.855886+00:00"
+    },
+    {
+      "id": "feat_legs_of_stone__ec3_",
+      "name": "Legs of Stone",
+      "path": "resources/feat_legs_of_stone_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bugul_noz__ec3_",
+      "name": "Bugul Noz",
+      "path": "resources/monster_bugul_noz_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "xulgath_skirmisher__ec3_",
+      "name": "Xulgath Skirmisher",
+      "path": "resources/monster_xulgath_skirmisher_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "ringmaster_s_staff__ec2_",
+      "name": "Ringmaster's Staff",
+      "path": "resources/item_ringmaster_s_staff_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.849913+00:00"
+    },
+    {
+      "id": "shraen_graveknight__ec5_",
+      "name": "Shraen Graveknight",
+      "path": "resources/monster_shraen_graveknight_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "darricus_stallit__ec2_",
+      "name": "Darricus Stallit",
+      "path": "resources/monster_darricus_stallit_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "unseasonable_squall__ec1_",
+      "name": "Unseasonable Squall",
+      "path": "resources/spell_unseasonable_squall_ec1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "evora_yarket__ec2_",
+      "name": "Evora Yarket",
+      "path": "resources/monster_evora_yarket_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "zuipnyrn__ec2_",
+      "name": "Zuipnyrn",
+      "path": "resources/monster_zuipnyrn_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "feat_endurance_of_the_rooted_tree__ec6_",
+      "name": "Endurance of the Rooted Tree",
+      "path": "resources/feat_endurance_of_the_rooted_tree_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "invisible_net__ec2_",
+      "name": "Invisible Net",
+      "path": "resources/item_invisible_net_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.848818+00:00"
+    },
+    {
+      "id": "shoony_tiller__ec3_",
+      "name": "Shoony Tiller",
+      "path": "resources/monster_shoony_tiller_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "feat_pivot_strike__ec1_",
+      "name": "Pivot Strike",
+      "path": "resources/feat_pivot_strike_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_improvisational_warrior__ec3_",
+      "name": "Improvisational Warrior",
+      "path": "resources/feat_improvisational_warrior_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mature_trained_companion__ec2_",
+      "name": "Mature Trained Companion",
+      "path": "resources/feat_mature_trained_companion_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "doblagub__ec4_",
+      "name": "Doblagub",
+      "path": "resources/monster_doblagub_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "pillar_of_water__ec2_",
+      "name": "Pillar of Water",
+      "path": "resources/spell_pillar_of_water_ec2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "zashathal_head_taker__ec4_",
+      "name": "Zashathal Head-taker",
+      "path": "resources/monster_zashathal_head_taker_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "muurfeli__ec5_",
+      "name": "Muurfeli",
+      "path": "resources/monster_muurfeli_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "butcher__ec0_",
+      "name": "Butcher",
+      "path": "resources/background_butcher_ec0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "juvenile_boar__ec1_",
+      "name": "Juvenile Boar",
+      "path": "resources/monster_juvenile_boar_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "feat_esteemed_visitor__ec3_",
+      "name": "Esteemed Visitor",
+      "path": "resources/feat_esteemed_visitor_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lyrt_cozurn__ec4_",
+      "name": "Lyrt Cozurn",
+      "path": "resources/monster_lyrt_cozurn_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "torrent_snare__ec1_",
+      "name": "Torrent Snare",
+      "path": "resources/item_torrent_snare_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:33.846558+00:00"
+    },
+    {
+      "id": "crimson_worm_repellent__ec5_",
+      "name": "Crimson Worm Repellent",
+      "path": "resources/item_crimson_worm_repellent_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.857680+00:00"
+    },
+    {
+      "id": "feat_denier_of_destruction__ec6_",
+      "name": "Denier of Destruction",
+      "path": "resources/feat_denier_of_destruction_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_annihilating_swing__ec6_",
+      "name": "Annihilating Swing",
+      "path": "resources/feat_annihilating_swing_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "shoony_hierarch__ec3_",
+      "name": "Shoony Hierarch",
+      "path": "resources/monster_shoony_hierarch_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "feat_focused_juggler__ec1_",
+      "name": "Focused Juggler",
+      "path": "resources/feat_focused_juggler_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "convergent_soldier__ec6_",
+      "name": "Convergent Soldier",
+      "path": "resources/monster_convergent_soldier_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "feat_quick_juggler__ec1_",
+      "name": "Quick Juggler",
+      "path": "resources/feat_quick_juggler_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_juggle__ec1_",
+      "name": "Juggle",
+      "path": "resources/feat_juggle_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bone_croupier__ec1_",
+      "name": "Bone Croupier",
+      "path": "resources/monster_bone_croupier_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "resin_seep_xulgath__ec3_",
+      "name": "Resin-seep Xulgath",
+      "path": "resources/monster_resin_seep_xulgath_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "feat_tough_tumbler__ec3_",
+      "name": "Tough Tumbler",
+      "path": "resources/feat_tough_tumbler_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "personal_rain_cloud__ec1_",
+      "name": "Personal Rain Cloud",
+      "path": "resources/spell_personal_rain_cloud_ec1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "terminate_bloodline__ec5_",
+      "name": "Terminate Bloodline",
+      "path": "resources/spell_terminate_bloodline_ec5.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "control_sand__ec5_",
+      "name": "Control Sand",
+      "path": "resources/spell_control_sand_ec5.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "greater_bullhook__ec2_",
+      "name": "Greater Bullhook",
+      "path": "resources/item_greater_bullhook_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.847599+00:00"
+    },
+    {
+      "id": "the_vanish_man__ec4_",
+      "name": "The Vanish Man",
+      "path": "resources/monster_the_vanish_man_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "saurian_worldwatcher__ec6_",
+      "name": "Saurian Worldwatcher",
+      "path": "resources/monster_saurian_worldwatcher_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "xulgath_thoughtmaw__ec6_",
+      "name": "Xulgath Thoughtmaw",
+      "path": "resources/monster_xulgath_thoughtmaw_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "moonstone_diadem__ec2_",
+      "name": "Moonstone Diadem",
+      "path": "resources/item_moonstone_diadem_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.849595+00:00"
+    },
+    {
+      "id": "yaganty__ec3_",
+      "name": "Yaganty",
+      "path": "resources/monster_yaganty_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "panacea_fruit__ec6_",
+      "name": "Panacea Fruit",
+      "path": "resources/item_panacea_fruit_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.863593+00:00"
+    },
+    {
+      "id": "wight_cultist__ec4_",
+      "name": "Wight Cultist",
+      "path": "resources/monster_wight_cultist_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "xilvirek__ec4_",
+      "name": "Xilvirek",
+      "path": "resources/monster_xilvirek_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "sodden_sentinels__ec4_",
+      "name": "Sodden Sentinels",
+      "path": "resources/monster_sodden_sentinels_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "gahlepod__ec4_",
+      "name": "Gahlepod",
+      "path": "resources/monster_gahlepod_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "brughadatch__ec4_",
+      "name": "Brughadatch",
+      "path": "resources/monster_brughadatch_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "jaleen__ec1_",
+      "name": "Jaleen",
+      "path": "resources/monster_jaleen_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "xulgath_roughrider__ec4_",
+      "name": "Xulgath Roughrider",
+      "path": "resources/monster_xulgath_roughrider_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "bladed_hoop__ec1_",
+      "name": "Bladed Hoop",
+      "path": "resources/weapon_bladed_hoop_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "qormintur__ec5_",
+      "name": "Qormintur",
+      "path": "resources/monster_qormintur_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "violet__ec1_",
+      "name": "Violet",
+      "path": "resources/monster_violet_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "zunkri__ec2_",
+      "name": "Zunkri",
+      "path": "resources/monster_zunkri_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "starved_staff__ec4_",
+      "name": "Starved Staff",
+      "path": "resources/monster_starved_staff_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "circus_born__ec0_",
+      "name": "Circus Born",
+      "path": "resources/background_circus_born_ec0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "greater_ringmaster_s_staff__ec2_",
+      "name": "Greater Ringmaster's Staff",
+      "path": "resources/item_greater_ringmaster_s_staff_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.850222+00:00"
+    },
+    {
+      "id": "giant_aukashungi__ec4_",
+      "name": "Giant Aukashungi",
+      "path": "resources/monster_giant_aukashungi_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "elysian_sheep__ec6_",
+      "name": "Elysian Sheep",
+      "path": "resources/monster_elysian_sheep_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "vavakia__ec6_",
+      "name": "Vavakia",
+      "path": "resources/monster_vavakia_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "greengut__ec5_",
+      "name": "Greengut",
+      "path": "resources/item_greengut_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.857979+00:00"
+    },
+    {
+      "id": "fang_snare__ec1_",
+      "name": "Fang Snare",
+      "path": "resources/item_fang_snare_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:33.845964+00:00"
+    },
+    {
+      "id": "pin_tingwheely__ec3_",
+      "name": "Pin Tingwheely",
+      "path": "resources/monster_pin_tingwheely_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "feat_banishing_blow__ec6_",
+      "name": "Banishing Blow",
+      "path": "resources/feat_banishing_blow_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "blow_in__ec0_",
+      "name": "Blow-in",
+      "path": "resources/background_blow_in_ec0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "ankylostar__ec4_",
+      "name": "Ankylostar",
+      "path": "resources/item_ankylostar_ec4.rpg",
+      "updated_at": "2026-04-20T18:19:33.854217+00:00"
+    },
+    {
+      "id": "blood_feast__ec4_",
+      "name": "Blood Feast",
+      "path": "resources/spell_blood_feast_ec4.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_verdant_presence__ec6_",
+      "name": "Verdant Presence",
+      "path": "resources/feat_verdant_presence_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "luminous_ooze__ec1_",
+      "name": "Luminous Ooze",
+      "path": "resources/monster_luminous_ooze_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "golem_grafter__ec3_",
+      "name": "Golem Grafter",
+      "path": "resources/archetype_golem_grafter_ec3.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_beast_speaker__ec2_",
+      "name": "Beast Speaker",
+      "path": "resources/feat_beast_speaker_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "purple_worm_repellent__ec5_",
+      "name": "Purple Worm Repellent",
+      "path": "resources/item_purple_worm_repellent_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.856844+00:00"
+    },
+    {
+      "id": "thunder_snare__ec1_",
+      "name": "Thunder Snare",
+      "path": "resources/item_thunder_snare_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:33.846356+00:00"
+    },
+    {
+      "id": "mystic_seer__ec0_",
+      "name": "Mystic Seer",
+      "path": "resources/background_mystic_seer_ec0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "bloodhound_shoony__ec3_",
+      "name": "Bloodhound Shoony",
+      "path": "resources/heritage_bloodhound_shoony_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "tears_of_the_last_azlanti__ec6_",
+      "name": "Tears of the Last Azlanti",
+      "path": "resources/item_tears_of_the_last_azlanti_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.865848+00:00"
+    },
+    {
+      "id": "urdefhan_hunter__ec5_",
+      "name": "Urdefhan Hunter",
+      "path": "resources/monster_urdefhan_hunter_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "inspiring_spotlight__ec2_",
+      "name": "Inspiring Spotlight",
+      "path": "resources/item_inspiring_spotlight_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.848589+00:00"
+    },
+    {
+      "id": "nemmia_bramblecloak__ec1_",
+      "name": "Nemmia Bramblecloak",
+      "path": "resources/monster_nemmia_bramblecloak_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "viskithrel__ec6_",
+      "name": "Viskithrel",
+      "path": "resources/monster_viskithrel_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "kharostan__ec5_",
+      "name": "Kharostan",
+      "path": "resources/monster_kharostan_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "urdefhan_dominator__ec5_",
+      "name": "Urdefhan Dominator",
+      "path": "resources/monster_urdefhan_dominator_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "feat_scamper_underfoot__ec3_",
+      "name": "Scamper Underfoot",
+      "path": "resources/feat_scamper_underfoot_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "upheaval__ec6_",
+      "name": "Upheaval",
+      "path": "resources/spell_upheaval_ec6.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "heedless_spurs__ec5_",
+      "name": "Heedless Spurs",
+      "path": "resources/item_heedless_spurs_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.858218+00:00"
+    },
+    {
+      "id": "xulgath_gutrager__ec4_",
+      "name": "Xulgath Gutrager",
+      "path": "resources/monster_xulgath_gutrager_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "corrupted_retainer__ec1_",
+      "name": "Corrupted Retainer",
+      "path": "resources/monster_corrupted_retainer_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "cat_sith__ec3_",
+      "name": "Cat Sith",
+      "path": "resources/monster_cat_sith_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "chimpanzee_visitant__ec2_",
+      "name": "Chimpanzee Visitant",
+      "path": "resources/monster_chimpanzee_visitant_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "feat_whirlwind_stance__ec1_",
+      "name": "Whirlwind Stance",
+      "path": "resources/feat_whirlwind_stance_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ec5",
+      "name": "source_ec5",
+      "path": "resources/source_source_ec5.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "ec4",
+      "name": "source_ec4",
+      "path": "resources/source_source_ec4.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "pinacosaurus__ec1_",
+      "name": "Pinacosaurus",
+      "path": "resources/monster_pinacosaurus_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "ararda__ec5_",
+      "name": "Ararda",
+      "path": "resources/monster_ararda_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "bugaboo__ec2_",
+      "name": "Bugaboo",
+      "path": "resources/monster_bugaboo_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "acrobat_s_staff__ec2_",
+      "name": "Acrobat's Staff",
+      "path": "resources/item_acrobat_s_staff_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.846792+00:00"
+    },
+    {
+      "id": "stirvyn_banyan__ec4_",
+      "name": "Stirvyn Banyan",
+      "path": "resources/monster_stirvyn_banyan_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "vermlek__ec1_",
+      "name": "Vermlek",
+      "path": "resources/monster_vermlek_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "shoony_militia_member__ec3_",
+      "name": "Shoony Militia Member",
+      "path": "resources/monster_shoony_militia_member_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "juggler__ec1_",
+      "name": "Juggler",
+      "path": "resources/archetype_juggler_ec1.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "tashlock_banyan__ec4_",
+      "name": "Tashlock Banyan",
+      "path": "resources/monster_tashlock_banyan_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "feat_dig_quickly__ec3_",
+      "name": "Dig Quickly",
+      "path": "resources/feat_dig_quickly_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ulthadar__ec2_",
+      "name": "Ulthadar",
+      "path": "resources/monster_ulthadar_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "feat_levering_strike__ec1_",
+      "name": "Levering Strike",
+      "path": "resources/feat_levering_strike_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "shoony__ec3_",
+      "name": "Shoony",
+      "path": "resources/ancestry_shoony_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "pruana_two_punch__ec1_",
+      "name": "Pruana Two-punch",
+      "path": "resources/monster_pruana_two_punch_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "ammut__ec5_",
+      "name": "Ammut",
+      "path": "resources/monster_ammut_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "feat_ringmaster_s_introduction__ec6_",
+      "name": "Ringmaster's Introduction",
+      "path": "resources/feat_ringmaster_s_introduction_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_staff_acrobat_dedication__ec1_",
+      "name": "Staff Acrobat Dedication",
+      "path": "resources/feat_staff_acrobat_dedication_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spore_sap__ec4_",
+      "name": "Spore Sap",
+      "path": "resources/item_spore_sap_ec4.rpg",
+      "updated_at": "2026-04-20T18:19:33.855130+00:00"
+    },
+    {
+      "id": "iffdahsil__ec5_",
+      "name": "Iffdahsil",
+      "path": "resources/monster_iffdahsil_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "feat_bullying_staff__ec1_",
+      "name": "Bullying Staff",
+      "path": "resources/feat_bullying_staff_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "xulgath_deepmouth__ec5_",
+      "name": "Xulgath Deepmouth",
+      "path": "resources/monster_xulgath_deepmouth_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "blood_wolf__ec1_",
+      "name": "Blood Wolf",
+      "path": "resources/monster_blood_wolf_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "arskuva_the_gnasher__ec4_",
+      "name": "Arskuva the Gnasher",
+      "path": "resources/monster_arskuva_the_gnasher_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "rime_slick__ec1_",
+      "name": "Rime Slick",
+      "path": "resources/spell_rime_slick_ec1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "celestial_menagerie_bruiser__ec2_",
+      "name": "Celestial Menagerie Bruiser",
+      "path": "resources/monster_celestial_menagerie_bruiser_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "hooklimb_xulgath__ec3_",
+      "name": "Hooklimb Xulgath",
+      "path": "resources/monster_hooklimb_xulgath_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "counteflora__ec3_",
+      "name": "Counteflora",
+      "path": "resources/monster_counteflora_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "ruanna_nyamma__ec2_",
+      "name": "Ruanna Nyamma",
+      "path": "resources/monster_ruanna_nyamma_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "aerialist__ec0_",
+      "name": "Aerialist",
+      "path": "resources/background_aerialist_ec0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "cavnakash__ec1_",
+      "name": "Cavnakash",
+      "path": "resources/monster_cavnakash_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "abberton_ruffians__ec1_",
+      "name": "Abberton Ruffians",
+      "path": "resources/monster_abberton_ruffians_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "staff_of_the_black_desert__ec5_",
+      "name": "Staff Of The Black Desert",
+      "path": "resources/item_staff_of_the_black_desert_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.859435+00:00"
+    },
+    {
+      "id": "death_drider__ec5_",
+      "name": "Death Drider",
+      "path": "resources/monster_death_drider_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "sea_surge__ec1_",
+      "name": "Sea Surge",
+      "path": "resources/spell_sea_surge_ec1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "jerkin_of_liberation__ec6_",
+      "name": "Jerkin of Liberation",
+      "path": "resources/armor_jerkin_of_liberation_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "giant_flea__ec1_",
+      "name": "Giant Flea",
+      "path": "resources/monster_giant_flea_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "lion_visitant__ec2_",
+      "name": "Lion Visitant",
+      "path": "resources/monster_lion_visitant_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "poi__ec1_",
+      "name": "Poi",
+      "path": "resources/weapon_poi_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "clownish_curse__ec2_",
+      "name": "Clownish Curse",
+      "path": "resources/spell_clownish_curse_ec2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "deluge__ec6_",
+      "name": "Deluge",
+      "path": "resources/spell_deluge_ec6.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "staff_acrobat__ec1_",
+      "name": "Staff Acrobat",
+      "path": "resources/archetype_staff_acrobat_ec1.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "golem_stylus__ec3_",
+      "name": "Golem Stylus",
+      "path": "resources/item_golem_stylus_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:33.852360+00:00"
+    },
+    {
+      "id": "shield_of_the_unified_legion__ec6_",
+      "name": "Shield of the Unified Legion",
+      "path": "resources/armor_shield_of_the_unified_legion_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "feat_steal_essence__ec6_",
+      "name": "Steal Essence",
+      "path": "resources/feat_steal_essence_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "grasping_tree__ec1_",
+      "name": "Grasping Tree",
+      "path": "resources/item_grasping_tree_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:33.846174+00:00"
+    },
+    {
+      "id": "celestial_hair__ec6_",
+      "name": "Celestial Hair",
+      "path": "resources/item_celestial_hair_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.861374+00:00"
+    },
+    {
+      "id": "ring_of_stoneshifting__ec3_",
+      "name": "Ring of Stoneshifting",
+      "path": "resources/item_ring_of_stoneshifting_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:33.852603+00:00"
+    },
+    {
+      "id": "convergent_giant_eagle__ec6_",
+      "name": "Convergent Giant Eagle",
+      "path": "resources/monster_convergent_giant_eagle_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "saints_balm__ec2_",
+      "name": "Saints' Balm",
+      "path": "resources/item_saints_balm_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.850401+00:00"
+    },
+    {
+      "id": "jellico_bounce_bounce__ec1_",
+      "name": "Jellico Bounce-bounce",
+      "path": "resources/monster_jellico_bounce_bounce_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "grail_of_twisted_desires__ec2_",
+      "name": "Grail of Twisted Desires",
+      "path": "resources/item_grail_of_twisted_desires_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.848127+00:00"
+    },
+    {
+      "id": "scorpion_whip__ec1_",
+      "name": "Scorpion Whip",
+      "path": "resources/weapon_scorpion_whip_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "animal_wrangler__ec0_",
+      "name": "Animal Wrangler",
+      "path": "resources/background_animal_wrangler_ec0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "fire_poi__ec1_",
+      "name": "Fire Poi",
+      "path": "resources/weapon_fire_poi_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "smoldering_leopard__ec1_",
+      "name": "Smoldering Leopard",
+      "path": "resources/monster_smoldering_leopard_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "clown__ec0_",
+      "name": "Clown",
+      "path": "resources/background_clown_ec0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "wondrous_figurines_candy_constrictor__ec2_",
+      "name": "Wondrous Figurines (Candy Constrictor)",
+      "path": "resources/item_wondrous_figurines_candy_constrictor_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.851655+00:00"
+    },
+    {
+      "id": "harrow_doll__ec4_",
+      "name": "Harrow Doll",
+      "path": "resources/monster_harrow_doll_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "thickcoat_shoony__ec3_",
+      "name": "Thickcoat Shoony",
+      "path": "resources/heritage_thickcoat_shoony_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_reclaim_spell__ec6_",
+      "name": "Reclaim Spell",
+      "path": "resources/feat_reclaim_spell_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "iridescent_elephant__ec2_",
+      "name": "Iridescent Elephant",
+      "path": "resources/monster_iridescent_elephant_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "favorable_review__ec2_",
+      "name": "Favorable Review",
+      "path": "resources/spell_favorable_review_ec2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "aroden_s_hearthstone__ec6_",
+      "name": "Aroden's Hearthstone",
+      "path": "resources/item_aroden_s_hearthstone_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.861170+00:00"
+    },
+    {
+      "id": "obsidian_golem__ec5_",
+      "name": "Obsidian Golem",
+      "path": "resources/monster_obsidian_golem_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "smiler__ec1_",
+      "name": "Smiler",
+      "path": "resources/monster_smiler_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "qurashith__ec4_",
+      "name": "Qurashith",
+      "path": "resources/monster_qurashith_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "elysian_titan__ec6_",
+      "name": "Elysian Titan",
+      "path": "resources/monster_elysian_titan_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "xulgath_bomber__ec3_",
+      "name": "Xulgath Bomber",
+      "path": "resources/monster_xulgath_bomber_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "beckoning_cat_amulet__ec2_",
+      "name": "Beckoning Cat Amulet",
+      "path": "resources/item_beckoning_cat_amulet_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.847012+00:00"
+    },
+    {
+      "id": "aives_the_smoke_dragon__ec2_",
+      "name": "Aives the Smoke Dragon",
+      "path": "resources/monster_aives_the_smoke_dragon_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "ledorick_banyan__ec4_",
+      "name": "Ledorick Banyan",
+      "path": "resources/monster_ledorick_banyan_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "kirosthrek__ec6_",
+      "name": "Kirosthrek",
+      "path": "resources/monster_kirosthrek_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "feat_insistent_command__ec2_",
+      "name": "Insistent Command",
+      "path": "resources/feat_insistent_command_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "corrosive_lizard__ec1_",
+      "name": "Corrosive Lizard",
+      "path": "resources/monster_corrosive_lizard_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "prying_survey__ec6_",
+      "name": "Prying Survey",
+      "path": "resources/spell_prying_survey_ec6.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "swardlands_delinquent__ec3_",
+      "name": "Swardlands Delinquent",
+      "path": "resources/monster_swardlands_delinquent_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "bogey__ec2_",
+      "name": "Bogey",
+      "path": "resources/monster_bogey_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "throwing_knife__ec1_",
+      "name": "Throwing Knife",
+      "path": "resources/weapon_throwing_knife_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "entrancing_eyes__ec4_",
+      "name": "Entrancing Eyes",
+      "path": "resources/spell_entrancing_eyes_ec4.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "kortos_diamond__ec6_",
+      "name": "Kortos Diamond",
+      "path": "resources/item_kortos_diamond_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.862681+00:00"
+    },
+    {
+      "id": "bomber_s_saddle__ec5_",
+      "name": "Bomber's Saddle",
+      "path": "resources/item_bomber_s_saddle_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.856438+00:00"
+    },
+    {
+      "id": "feat_reflexive_catch__ec1_",
+      "name": "Reflexive Catch",
+      "path": "resources/feat_reflexive_catch_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "locket_of_sealed_nightmares__ec6_",
+      "name": "Locket of Sealed Nightmares",
+      "path": "resources/item_locket_of_sealed_nightmares_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.863305+00:00"
+    },
+    {
+      "id": "feat_improvisational_defender__ec3_",
+      "name": "Improvisational Defender",
+      "path": "resources/feat_improvisational_defender_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mistress_dusklight__ec2_",
+      "name": "Mistress Dusklight",
+      "path": "resources/monster_mistress_dusklight_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "hunter_s_dawn__ec6_",
+      "name": "Hunter's Dawn",
+      "path": "resources/item_hunter_s_dawn_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.861998+00:00"
+    },
+    {
+      "id": "thessekka__ec3_",
+      "name": "Thessekka",
+      "path": "resources/monster_thessekka_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "kimilekki__ec6_",
+      "name": "Kimilekki",
+      "path": "resources/monster_kimilekki_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "feat_juggler_dedication__ec1_",
+      "name": "Juggler Dedication",
+      "path": "resources/feat_juggler_dedication_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spangled_rider_s_suit__ec2_",
+      "name": "Spangled Rider's Suit",
+      "path": "resources/armor_spangled_rider_s_suit_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "feat_handy_with_your_paws__ec3_",
+      "name": "Handy with Your Paws",
+      "path": "resources/feat_handy_with_your_paws_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bladed_diabolo__ec1_",
+      "name": "Bladed Diabolo",
+      "path": "resources/weapon_bladed_diabolo_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_ravening_s_desperation__ec3_",
+      "name": "Ravening's Desperation",
+      "path": "resources/feat_ravening_s_desperation_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "marvelous_calliope__ec2_",
+      "name": "Marvelous Calliope",
+      "path": "resources/item_marvelous_calliope_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.849285+00:00"
+    },
+    {
+      "id": "rigger__ec0_",
+      "name": "Rigger",
+      "path": "resources/background_rigger_ec0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "rhovo__ec1_",
+      "name": "Rhovo",
+      "path": "resources/monster_rhovo_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "cu_sith__ec3_",
+      "name": "Cu Sith",
+      "path": "resources/monster_cu_sith_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "xulgath_spinesnapper__ec2_",
+      "name": "Xulgath Spinesnapper",
+      "path": "resources/monster_xulgath_spinesnapper_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "dreamer_of_the_verdant_moon__ec3_",
+      "name": "Dreamer of the Verdant Moon",
+      "path": "resources/background_dreamer_of_the_verdant_moon_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_log_roll__ec3_",
+      "name": "Log Roll",
+      "path": "resources/feat_log_roll_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ec1",
+      "name": "source_ec1",
+      "path": "resources/source_source_ec1.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "ec0",
+      "name": "source_ec0",
+      "path": "resources/source_source_ec0.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "life_s_last_breath__ec5_",
+      "name": "Life's Last Breath",
+      "path": "resources/item_life_s_last_breath_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.858632+00:00"
+    },
+    {
+      "id": "barker__ec0_",
+      "name": "Barker",
+      "path": "resources/background_barker_ec0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "statuette__ec4_",
+      "name": "Statuette",
+      "path": "resources/spell_statuette_ec4.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "piereta__ec6_",
+      "name": "Piereta",
+      "path": "resources/item_piereta_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.864416+00:00"
+    },
+    {
+      "id": "thanatotic_titan__ec6_",
+      "name": "Thanatotic Titan",
+      "path": "resources/monster_thanatotic_titan_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "feat_practiced_paddler__ec3_",
+      "name": "Practiced Paddler",
+      "path": "resources/feat_practiced_paddler_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "devour_life__ec6_",
+      "name": "Devour Life",
+      "path": "resources/spell_devour_life_ec6.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "tallow_ooze__ec4_",
+      "name": "Tallow Ooze",
+      "path": "resources/monster_tallow_ooze_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "andera_paldreen__ec2_",
+      "name": "Andera Paldreen",
+      "path": "resources/monster_andera_paldreen_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "saurian_warmonger__ec6_",
+      "name": "Saurian Warmonger",
+      "path": "resources/monster_saurian_warmonger_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "raptor_guard_wight__ec5_",
+      "name": "Raptor Guard Wight",
+      "path": "resources/monster_raptor_guard_wight_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "feat_turpin_rowe_lumberjack_dedication__ec3_",
+      "name": "Turpin Rowe Lumberjack Dedication",
+      "path": "resources/feat_turpin_rowe_lumberjack_dedication_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pyrotechnics__ec2_",
+      "name": "Pyrotechnics",
+      "path": "resources/spell_pyrotechnics_ec2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "scouring_sand__ec1_",
+      "name": "Scouring Sand",
+      "path": "resources/spell_scouring_sand_ec1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "astral_labyrinth__ec6_",
+      "name": "Astral Labyrinth",
+      "path": "resources/spell_astral_labyrinth_ec6.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_splendid_companion__ec2_",
+      "name": "Splendid Companion",
+      "path": "resources/feat_splendid_companion_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_steadfast_ally__ec3_",
+      "name": "Steadfast Ally",
+      "path": "resources/feat_steadfast_ally_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bitter_truth_bandit__ec3_",
+      "name": "Bitter Truth Bandit",
+      "path": "resources/monster_bitter_truth_bandit_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "fishseeker_shoony__ec3_",
+      "name": "Fishseeker Shoony",
+      "path": "resources/heritage_fishseeker_shoony_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_animal_trainer_dedication__ec2_",
+      "name": "Animal Trainer Dedication",
+      "path": "resources/feat_animal_trainer_dedication_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pillars_of_sand__ec5_",
+      "name": "Pillars of Sand",
+      "path": "resources/spell_pillars_of_sand_ec5.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "xulgath_bilebearer__ec1_",
+      "name": "Xulgath Bilebearer",
+      "path": "resources/monster_xulgath_bilebearer_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "undermine_reality__ec6_",
+      "name": "Undermine Reality",
+      "path": "resources/spell_undermine_reality_ec6.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "juggling_club__ec1_",
+      "name": "Juggling Club",
+      "path": "resources/weapon_juggling_club_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "ec6",
+      "name": "source_ec6",
+      "path": "resources/source_source_ec6.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "daring_danika__ec1_",
+      "name": "Daring Danika",
+      "path": "resources/monster_daring_danika_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "paddler_shoony__ec3_",
+      "name": "Paddler Shoony",
+      "path": "resources/heritage_paddler_shoony_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_iron_lung__ec3_",
+      "name": "Iron Lung",
+      "path": "resources/feat_iron_lung_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ambrosia_of_undying_hope__ec6_",
+      "name": "Ambrosia of Undying Hope",
+      "path": "resources/item_ambrosia_of_undying_hope_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.860761+00:00"
+    },
+    {
+      "id": "stole_of_civility__ec2_",
+      "name": "Stole of Civility",
+      "path": "resources/item_stole_of_civility_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.850822+00:00"
+    },
+    {
+      "id": "gluttondark_babau__ec2_",
+      "name": "Gluttondark Babau",
+      "path": "resources/monster_gluttondark_babau_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "feat_specialized_companion__ec2_",
+      "name": "Specialized Companion",
+      "path": "resources/feat_specialized_companion_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "urdefhan_high_tormentor__ec5_",
+      "name": "Urdefhan High Tormentor",
+      "path": "resources/monster_urdefhan_high_tormentor_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "sarvel_ever_hunger__ec6_",
+      "name": "Sarvel Ever-hunger",
+      "path": "resources/monster_sarvel_ever_hunger_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "xulgath_stoneliege__ec3_",
+      "name": "Xulgath Stoneliege",
+      "path": "resources/monster_xulgath_stoneliege_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "aukashungi_swarm__ec4_",
+      "name": "Aukashungi Swarm",
+      "path": "resources/monster_aukashungi_swarm_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "feat_reflecting_riposte__ec6_",
+      "name": "Reflecting Riposte",
+      "path": "resources/feat_reflecting_riposte_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bullhook_standard__ec2_",
+      "name": "Bullhook (Standard)",
+      "path": "resources/item_bullhook_standard_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.847291+00:00"
+    },
+    {
+      "id": "feat_tenacious_blood_magic__ec6_",
+      "name": "Tenacious Blood Magic",
+      "path": "resources/feat_tenacious_blood_magic_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "breath_of_drought__ec1_",
+      "name": "Breath of Drought",
+      "path": "resources/spell_breath_of_drought_ec1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "deghuun_child_of_mhar__ec6_",
+      "name": "Deghuun (Child of Mhar)",
+      "path": "resources/monster_deghuun_child_of_mhar_ec6.rpg",
+      "updated_at": "2026-04-15T14:13:04.370179"
+    },
+    {
+      "id": "azure_worm_repellent__ec5_",
+      "name": "Azure Worm Repellent",
+      "path": "resources/item_azure_worm_repellent_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.857266+00:00"
+    },
+    {
+      "id": "skarja_s_heartstone__ec3_",
+      "name": "Skarja's Heartstone",
+      "path": "resources/item_skarja_s_heartstone_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:33.853794+00:00"
+    },
+    {
+      "id": "abrikandilu__ec1_",
+      "name": "Abrikandilu",
+      "path": "resources/monster_abrikandilu_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "sudden_bolt__ec1_",
+      "name": "Sudden Bolt",
+      "path": "resources/spell_sudden_bolt_ec1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "dust_pods__ec1_",
+      "name": "Dust Pods",
+      "path": "resources/item_dust_pods_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:33.845764+00:00"
+    },
+    {
+      "id": "vitalia__ec5_",
+      "name": "Vitalia",
+      "path": "resources/monster_vitalia_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "tanessa_fleer__ec3_",
+      "name": "Tanessa Fleer",
+      "path": "resources/monster_tanessa_fleer_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "feat_axe_climber__ec3_",
+      "name": "Axe Climber",
+      "path": "resources/feat_axe_climber_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_staff_sweep__ec1_",
+      "name": "Staff Sweep",
+      "path": "resources/feat_staff_sweep_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "planar_ribbon__ec6_",
+      "name": "Planar Ribbon",
+      "path": "resources/item_planar_ribbon_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:33.864974+00:00"
+    },
+    {
+      "id": "muse_phantom__ec2_",
+      "name": "Muse Phantom",
+      "path": "resources/monster_muse_phantom_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "wondrous_figurines_rubber_bear__ec2_",
+      "name": "Wondrous Figurines (Rubber Bear)",
+      "path": "resources/item_wondrous_figurines_rubber_bear_ec2.rpg",
+      "updated_at": "2026-04-20T18:19:33.851998+00:00"
+    },
+    {
+      "id": "bogeyman__ec2_",
+      "name": "Bogeyman",
+      "path": "resources/monster_bogeyman_ec2.rpg",
+      "updated_at": "2026-04-15T14:13:03.623937"
+    },
+    {
+      "id": "blightburn_ward__ec5_",
+      "name": "Blightburn Ward",
+      "path": "resources/item_blightburn_ward_ec5.rpg",
+      "updated_at": "2026-04-20T18:19:33.856048+00:00"
+    },
+    {
+      "id": "headless_xulgath__ec3_",
+      "name": "Headless Xulgath",
+      "path": "resources/monster_headless_xulgath_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "herecite_of_zevgavizeb__ec3_",
+      "name": "Herecite of Zevgavizeb",
+      "path": "resources/monster_herecite_of_zevgavizeb_ec3.rpg",
+      "updated_at": "2026-04-15T14:13:03.806634"
+    },
+    {
+      "id": "feat_accursed_clay_fist__ec3_",
+      "name": "Accursed Clay Fist",
+      "path": "resources/feat_accursed_clay_fist_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_opportune_throw__ec1_",
+      "name": "Opportune Throw",
+      "path": "resources/feat_opportune_throw_ec1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "jawbreaker_shield__ec4_",
+      "name": "Jawbreaker Shield",
+      "path": "resources/item_jawbreaker_shield_ec4.rpg",
+      "updated_at": "2026-04-20T18:19:33.854702+00:00"
+    },
+    {
+      "id": "stoneraiser_javelin__ec4_",
+      "name": "Stoneraiser Javelin",
+      "path": "resources/item_stoneraiser_javelin_ec4.rpg",
+      "updated_at": "2026-04-20T18:19:33.855488+00:00"
+    },
+    {
+      "id": "feat_axe_thrower__ec3_",
+      "name": "Axe Thrower",
+      "path": "resources/feat_axe_thrower_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "helg_eats_the_eaters__ec4_",
+      "name": "Helg Eats-the-eaters",
+      "path": "resources/monster_helg_eats_the_eaters_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "dyzallin_shraen__ec5_",
+      "name": "Dyzallin Shraen",
+      "path": "resources/monster_dyzallin_shraen_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    },
+    {
+      "id": "feat_astonishing_explosion__ec6_",
+      "name": "Astonishing Explosion",
+      "path": "resources/feat_astonishing_explosion_ec6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "blightburn_blast__ec5_",
+      "name": "Blightburn Blast",
+      "path": "resources/spell_blightburn_blast_ec5.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "faceless_butcher__ec4_",
+      "name": "Faceless Butcher",
+      "path": "resources/monster_faceless_butcher_ec4.rpg",
+      "updated_at": "2026-04-15T14:13:03.987259"
+    },
+    {
+      "id": "feat_widen_the_gap__ec3_",
+      "name": "Widen the Gap",
+      "path": "resources/feat_widen_the_gap_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "verdant_sprout__ec1_",
+      "name": "Verdant Sprout",
+      "path": "resources/spell_verdant_sprout_ec1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "mechanical_carny__ec1_",
+      "name": "Mechanical Carny",
+      "path": "resources/monster_mechanical_carny_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "viktor_volkano__ec1_",
+      "name": "Viktor Volkano",
+      "path": "resources/monster_viktor_volkano_ec1.rpg",
+      "updated_at": "2026-04-15T14:13:03.442503"
+    },
+    {
+      "id": "feat_loyal_empath__ec3_",
+      "name": "Loyal Empath",
+      "path": "resources/feat_loyal_empath_ec3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "necrotic_radiation__ec4_",
+      "name": "Necrotic Radiation",
+      "path": "resources/spell_necrotic_radiation_ec4.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "ravening_maw__ec3_",
+      "name": "Ravening Maw",
+      "path": "resources/spell_ravening_maw_ec3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "zinogyvaz__ec5_",
+      "name": "Zinogyvaz",
+      "path": "resources/monster_zinogyvaz_ec5.rpg",
+      "updated_at": "2026-04-15T14:13:04.178777"
+    }
+  ]
+}
